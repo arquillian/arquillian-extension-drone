@@ -61,6 +61,13 @@ include::{asciidoctor-source}/drone-spi.adoc[]
 
 endif::generated-doc[]
 
+== Maintainers
+
+* https://github.com/lprimak[Lenny Primak] (lead)
+* https://github.com/rhusar[Radoslav Husar]
+
+Past maintainers include Karel Piwko, Matouš Jobánek and the Arquillian team at Red Hat.
+
 == Building the project
 
 Prerequisites:
