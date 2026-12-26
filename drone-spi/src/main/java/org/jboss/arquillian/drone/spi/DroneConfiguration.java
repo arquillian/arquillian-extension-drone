@@ -94,6 +94,5 @@ public interface DroneConfiguration<C extends DroneConfiguration<C>> {
      *
      * @return Configured configuration instance
      */
-    @Deprecated
     C configure(ArquillianDescriptor descriptor, Class<? extends Annotation> qualifier);
 }
