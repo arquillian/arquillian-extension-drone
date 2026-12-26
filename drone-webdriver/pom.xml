@@ -314,6 +314,10 @@
                 <version.selenium>${version.selenium}</version.selenium>
                 <seleniumServerVersion>${version.selenium}</seleniumServerVersion>
               </systemPropertyVariables>
+              <environmentVariables>
+                <!-- CI runners have no display; also covers Firefox started without arquillian.xml -->
+                <MOZ_HEADLESS>1</MOZ_HEADLESS>
+              </environmentVariables>
             </configuration>
             <dependencies>
               <dependency>
