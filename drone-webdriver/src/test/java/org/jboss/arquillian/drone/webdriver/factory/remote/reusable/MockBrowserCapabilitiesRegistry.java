@@ -28,8 +28,6 @@ public class MockBrowserCapabilitiesRegistry implements BrowserCapabilitiesRegis
             registerBrowserCapabilitiesFor(browser, new BrowserCapabilitiesList.Firefox());
         } else if ("htmlunit".equals(browser)) {
             registerBrowserCapabilitiesFor(browser, new BrowserCapabilitiesList.HtmlUnit());
-        } else if ("internetexplorer".equals(browser)) {
-            registerBrowserCapabilitiesFor(browser, new BrowserCapabilitiesList.InternetExplorer());
         } else if ("safari".equals(browser)) {
             registerBrowserCapabilitiesFor(browser, new BrowserCapabilitiesList.Safari());
         } else if ("chromeheadless".equals(browser)) {

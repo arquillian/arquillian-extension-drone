@@ -49,8 +49,6 @@ public class WebDriverConfiguration implements DroneConfiguration<WebDriverConfi
         }
     }
 
-    private int iePort;
-
     private URL remoteAddress;
 
     private String browser;
@@ -144,14 +142,6 @@ public class WebDriverConfiguration implements DroneConfiguration<WebDriverConfi
     @Override
     public String getConfigurationName() {
         return CONFIGURATION_NAME;
-    }
-
-    public int getIePort() {
-        return iePort;
-    }
-
-    public void setIePort(final int iePort) {
-        this.iePort = iePort;
     }
 
     public String getImplementationClass() {

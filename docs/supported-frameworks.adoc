@@ -21,7 +21,6 @@ the `@Drone` annotation.
 |ChromeDriver +
  FirefoxDriver +
  HtmlUnitDriver +
- InternetExplorerDriver +
  OperaDriver +
  RemoteDriver +
  WebDriver

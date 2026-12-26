@@ -55,18 +55,6 @@ public class CapabilityTypeMapper {
         // Firefox
         TYPE_MAP.put("loggingPrefs", MapValueMapper.INSTANCE);
 
-        // Internet Explorer (https://code.google.com/p/selenium/wiki/Capabilities#IE_specific)
-        TYPE_MAP.put("browserAttachTimeout", IntegerValueMapper.INSTANCE);
-        TYPE_MAP.put("enableElementCacheCleanup", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("enablePersistentHover", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("ignoreProtectedModeSettings", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("ignoreZoomSetting", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("ie.ensureCleanSession", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("ie.forceCreateProcessApi", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("ie.setProxyByServer", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("ie.usePerProcessProxy", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("requireWindowFocus", BooleanValueMapper.INSTANCE);
-        TYPE_MAP.put("silent", BooleanValueMapper.INSTANCE);
     }
 
     public static boolean isCastNeeded(String propertyName) {

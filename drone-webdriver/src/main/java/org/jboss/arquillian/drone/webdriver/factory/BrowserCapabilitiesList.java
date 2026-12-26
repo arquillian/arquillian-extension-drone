@@ -4,7 +4,6 @@ import org.jboss.arquillian.drone.webdriver.spi.BrowserCapabilities;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.firefox.FirefoxOptions;
-import org.openqa.selenium.ie.InternetExplorerOptions;
 import org.openqa.selenium.safari.SafariOptions;
 
 import java.util.Collections;
@@ -24,7 +23,6 @@ public class BrowserCapabilitiesList {
         public static ChromeOptions CHROME = new ChromeOptions();
         public static EdgeOptions EDGE = new EdgeOptions();
         public static FirefoxOptions FIREFOX = new FirefoxOptions();
-        public static InternetExplorerOptions IE = new InternetExplorerOptions();
         public static SafariOptions SAFARI = new SafariOptions();
     }
 
@@ -112,29 +110,6 @@ public class BrowserCapabilitiesList {
         @Override
         public String getReadableName() {
             return "htmlunit";
-        }
-
-        @Override
-        public int getPrecedence() {
-            return 0;
-        }
-    }
-
-    public static class InternetExplorer implements BrowserCapabilities {
-
-        @Override
-        public String getImplementationClassName() {
-            return "org.openqa.selenium.ie.InternetExplorerDriver";
-        }
-
-        @Override
-        public Map<String, ?> getRawCapabilities() {
-            return Capabilities.IE.asMap();
-        }
-
-        @Override
-        public String getReadableName() {
-            return "internetexplorer";
         }
 
         @Override
