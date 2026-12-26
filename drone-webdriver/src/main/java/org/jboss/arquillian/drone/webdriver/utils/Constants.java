@@ -30,7 +30,6 @@ public class Constants {
     // This is only expected driver that needs to be on classpath to make DroneHtmlUnitDriver loadable
     // the real HtmlUnitDriver implementation is: "org.jboss.arquillian.drone.webdriver.htmlunit.DroneHtmlUnitDriver"
     public static final String HTMLUNIT_DRIVER = "org.openqa.selenium.htmlunit.HtmlUnitDriver";
-    public static final String IE_DRIVER = "org.openqa.selenium.ie.InternetExplorerDriver";
     public static final String WEB_DRIVER = "org.openqa.selenium.WebDriver";
     public static final String OPERA_DRIVER = "org.openqa.selenium.opera.OperaDriver";
     public static final String REMOTE_DRIVER = "org.openqa.selenium.remote.RemoteWebDriver";

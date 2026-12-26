@@ -139,33 +139,6 @@ _Architecture_ - in arquillian.xml file, you can explicitly specify the target a
 |===
 
 
-===== IE driver
-|===
-
-|System property |webdriver.ie.driver
-
-|arquillian.xml property
-|ieDriverBinary
-
-|Resolution of latest version supported
-|yes
-
-|Version driver property
-|ieDriverVersion
-
-|Url driver property
-|ieDriverUrl
-
-|Cache subdirectory
-|internetExplorer
-
-|Architecture
-|ieDriverArch +
-Supported values: "Win32" and "x64"
-|===
-
-The architecture of the binary can be explicitly specified because the 64 bit version of the IE driver is having issues with `sendKeys` method at some specific conditions.
-
 ===== Opera driver
 |===
 

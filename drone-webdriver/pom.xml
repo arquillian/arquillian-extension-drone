@@ -93,11 +93,6 @@
     </dependency>
     <dependency>
       <groupId>org.seleniumhq.selenium</groupId>
-      <artifactId>selenium-ie-driver</artifactId>
-      <scope>provided</scope>
-    </dependency>
-    <dependency>
-      <groupId>org.seleniumhq.selenium</groupId>
       <artifactId>selenium-remote-driver</artifactId>
       <scope>provided</scope>
     </dependency>
@@ -255,7 +250,6 @@
         <selenium.edge.driver>org.seleniumhq.selenium:selenium-edge-driver</selenium.edge.driver>
         <selenium.firefox.driver>org.seleniumhq.selenium:selenium-firefox-driver</selenium.firefox.driver>
         <selenium.htmlunit.driver>org.seleniumhq.selenium:htmlunit3-driver:jar</selenium.htmlunit.driver>
-        <selenium.ie.driver>org.seleniumhq.selenium:selenium-ie-driver:jar</selenium.ie.driver>
         <selenium.safari.driver>org.seleniumhq.selenium:selenium-safari-driver:jar</selenium.safari.driver>
       </properties>
 
@@ -322,10 +316,10 @@
                       <property>browser</property>
                       <message>browser property must be specified!</message>
                       <regex>
-                        firefox|android|htmlUnit|htmlunit|safari|chrome|iphone|internetExplorer|internetexplorer|edge|chromeHeadless|chromeheadless
+                        firefox|android|htmlUnit|htmlunit|safari|chrome|iphone|edge|chromeHeadless|chromeheadless
                       </regex>
                       <regexMessage>-Dbrowser must be one of: firefox, android, htmlUnit/htmlunit, safari, chrome,
-                        iphone, internetExplorer/internetexplorer, edge, chromeHeadless/chromeheadless but was ${browser}
+                        iphone, edge, chromeHeadless/chromeheadless but was ${browser}
                       </regexMessage>
                     </requireProperty>
                   </rules>
@@ -500,22 +494,6 @@
         <selenium.safari.driver>dummy</selenium.safari.driver>
       </properties>
     </profile>
-    <profile>
-      <id>ie</id>
-
-      <activation>
-        <property>
-          <name>browser</name>
-          <value>ie</value>
-        </property>
-      </activation>
-
-      <properties>
-        <browser>ie</browser>
-        <selenium.ie.driver>dummy</selenium.ie.driver>
-      </properties>
-    </profile>
-
     <profile>
       <id>jdk12plus</id>
       <activation>

@@ -77,14 +77,9 @@ Following values are valid:
 * chromeHeadless or chromeheadless
 * firefox
 * htmlUnit  or htmlunit
-* internetExplorer or internetexplorer
 * opera
 * safari
 * edge
-
-|iePort
-|-
-|Default port where to connect for Internet Explorer driver
 
 |remoteAddress
 |http://localhost:4444/wd/hub
