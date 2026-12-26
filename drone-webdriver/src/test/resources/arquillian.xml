@@ -16,6 +16,7 @@
     <!-- All these capabilities are related to Firefox only -->
     <property name="webdriver.firefox.profile">selenium</property>
     <property name="firefoxUserPreferences">target/test-classes/prefs.js</property>
+    <property name="firefoxArguments">-headless</property>
     <property name="acceptSslCerts">true</property>
     <property name="webStorageEnabled">true</property>
     <property name="loggingPrefs">driver=WARNING,profiling=INFO</property>
@@ -37,6 +38,7 @@
     <!-- All these capabilities are related to Firefox only -->
     <property name="webdriver.firefox.profile">selenium</property>
     <property name="firefoxUserPreferences">target/test-classes/prefs.js</property>
+    <property name="firefoxArguments">-headless</property>
     <property name="acceptSslCerts">true</property>
     <property name="webStorageEnabled">true</property>
     <property name="loggingPrefs">driver=WARNING,profiling=INFO</property>
@@ -59,6 +61,7 @@
     <!-- All these capabilities are related to Firefox only -->
     <property name="webdriver.firefox.profile">selenium</property>
     <property name="firefoxUserPreferences">target/test-classes/prefs.js</property>
+    <property name="firefoxArguments">-headless</property>
     <property name="acceptSslCerts">true</property>
     <property name="webStorageEnabled">true</property>
     <property name="loggingPrefs">driver=WARNING,profiling=INFO</property>
